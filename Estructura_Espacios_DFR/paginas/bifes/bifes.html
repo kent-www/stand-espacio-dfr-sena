@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#061b43">
+
+    <title>Bifes | Espacio DFR</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="bifes.css">
+</head>
+
+<body>
+
+    <!-- FONDO DE LA PÁGINA -->
+    <div class="fondo-pagina" aria-hidden="true"></div>
+    <div class="velo-fondo" aria-hidden="true"></div>
+
+
+    
+<!-- =================================
+     BARRA DE NAVEGACIÓN
+================================== -->
+
+<header class="barra-superior">
+
+    <!-- LOGO Y NOMBRE -->
+    <a class="marca" href="../../index.html" aria-label="Ir al inicio">
+
+        <img
+            src="img/Logo_Principal.png"
+            alt="Logo Espacio DFR"
+            class="logo"
+        >
+
+        <span class="nombre-marca">
+            Espacio <strong>DFR</strong>
+        </span>
+
+    </a>
+
+    <span class="separador-marca"></span>
+
+    <!-- ESLOGAN -->
+    <p class="eslogan">
+        Muebles que se sienten
+        <br>
+        como hogar
+    </p>
+
+    <!-- BOTÓN MENÚ MÓVIL -->
+    <button
+        class="boton-menu"
+        id="botonMenu"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="menuMovil">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- CONTENEDOR DE NAVEGACIÓN -->
+    <div class="menu-movil" id="menuMovil">
+
+        <!-- NAVEGACIÓN PRINCIPAL -->
+        <nav class="navegacion" aria-label="Navegación principal">
+
+            <a href="../../index.html">
+                Inicio
+            </a>
+
+            <a href="../../nosotros.html">
+                Sobre Nosotros
+            </a>
+
+        </nav>
+
+        <!-- MÁS COLECCIONES -->
+        <div class="desplegable-colecciones">
+
+            <button
+                class="boton-colecciones"
+                id="abrirColeccionesNav"
+                type="button"
+                aria-expanded="false"
+                aria-controls="menuColeccionesNav">
+
+                <span>Seguir Explorando:</span>
+
+                <span class="flecha-colecciones">⌄</span>
+
+            </button>
+
+            <div
+                class="menu-colecciones"
+                id="menuColeccionesNav"
+                hidden>
+
+                <a href="../comedor/comedor.html">Comedor</a>
+                <a href="../oficina/oficina.html">Oficina</a>
+                <a href="../cocina/cocina.html">Cocina</a>
+                <a href="../baño/baño.html">Baños</a>
+                <a href="../poltronas/poltronas.html">Poltronas</a>
+                <a href="../cortinas y persianas/">Cortinas & Persianas</a>
+                <a href="../multimuebles/multimuebles.html">Multimuebles</a>
+                <a href="../bifes/bifes.html">Bifes</a>
+                <a href="../sala/sala.html">Salas</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+    <!-- =================================
+         CONTENIDO PRINCIPAL
+    ================================== -->
+
+    <main class="contenido">
+
+
+        <!-- =================================
+             PRESENTACIÓN
+        ================================== -->
+
+        <section class="presentacion">
+
+            <span class="etiqueta">
+                COLECCIÓN BIFES
+            </span>
+
+
+            <h1>
+                Espacios para
+                <br>
+                compartir <span>momentos</span>
+            </h1>
+
+
+            <p class="descripcion">
+                Diseño, comodidad y estilo para convertir accesorios
+                en una visualizacion memorable.
+            </p>
+
+
+            <!-- BOTÓN EXPLORAR 
+
+            <a class="boton-explorar" href="#galeria">
+
+                Explorar colección
+
+                <span>→</span>
+
+            </a>
+        -->
+
+
+
+            <!-- =================================
+                 BENEFICIOS
+            ================================== -->
+
+            <div class="beneficios">
+
+                <div class="beneficio">
+
+                    <span class="beneficio-icono">
+                        ▣
+                    </span>
+
+                    <span>
+                        Envío gratis
+                        <br>
+                        <b>desde $320</b>
+                    </span>
+
+                </div>
+
+
+                <div class="beneficio">
+
+                    <span class="beneficio-icono">
+                        ◇
+                    </span>
+
+                    <span>
+                        Devoluciones
+                        <br>
+                        <b>30 días</b>
+                    </span>
+
+                </div>
+
+
+                <div class="beneficio">
+
+                    <span class="beneficio-icono">
+                        ▣
+                    </span>
+
+                    <span>
+                        Pagos
+                        <br>
+                        <b>seguros</b>
+                    </span>
+
+                </div>
+
+
+                <div class="beneficio">
+
+                    <span class="beneficio-icono">
+                        ♧
+                    </span>
+
+                    <span>
+                        Soporte
+                        <br>
+                        <b>experto</b>
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             GALERÍA Y RULETA DE VIDEOS
+        ================================== -->
+
+        <section
+            class="galeria"
+            id="galeria"
+            aria-label="Galería de comedores"
+        >
+
+
+            <!-- =================================
+                 REPRODUCTOR PRINCIPAL
+            ================================== -->
+
+            <div class="reproductor-contenedor">
+
+                <div class="reproductor-circular">
+
+                    <video
+                    id="videoPrincipal"
+                    class="video-principal"
+                    muted
+                    autoplay muted loop playsinline
+                    preload="metadata"
+                    poster="img/bifes-00.jpg"
+                    >
+
+                        <source
+                            src="img/bifes-00.mp4"
+                            type="video/mp4"
+                        >
+
+                        Tu navegador no puede reproducir este video.
+
+                    </video>
+
+                    <!-- NÚMERO DEL VIDEO SELECCIONADO -->
+
+                    <div
+                        class="numero-video"
+                        id="numeroVideo"
+                    >
+                        BIFES 01 / 08
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 RULETA INFINITA
+            ================================== -->
+
+            <div class="ruleta-contenedor">
+
+
+                <!-- AQUÍ JAVASCRIPT GENERARÁ
+                     LOS 7 VIDEOS VISIBLES -->
+
+                <div
+                    class="ruleta"
+                    id="ruleta"
+                    aria-label="Selector de videos"
+                >
+
+                </div>
+
+
+
+                <!-- SELECTOR EXTERIOR -->
+
+                <div class="puntero" aria-hidden="true">
+
+                    <svg viewBox="0 0 80 100">
+
+                        <path
+                            d="M4 50 L52 5 L52 29 L76 29 L76 71 L52 71 L52 95 Z"
+                            fill="#eaf2ff"
+                            stroke="#8ba8d9"
+                            stroke-width="3"
+                            stroke-linejoin="round"
+                        />
+
+                    </svg>
+
+                </div>
+
+
+
+                <!-- BOTONES PARA CAMBIAR DE VIDEO -->
+
+                <div class="controles-ruleta">
+
+                    <button
+                        type="button"
+                        id="anterior"
+                        aria-label="Video anterior"
+                    >
+                        ↑
+                    </button>
+
+
+                    <button
+                        type="button"
+                        id="siguiente"
+                        aria-label="Video siguiente"
+                    >
+                        ↓
+                    </button>
+
+                </div>
+
+
+
+                <!-- INDICACIÓN DE DESLIZAMIENTO -->
+
+                <p class="ayuda-ruleta">
+                    Desliza para descubrir más diseños
+                </p>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =================================
+         ARCHIVO JAVASCRIPT
+    ================================== -->
+
+    <script src="bifes.js"></script>
+
+</body>
+</html>

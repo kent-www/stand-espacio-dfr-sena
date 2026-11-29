@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Conócenos | DFR</title>
+
+    <link
+        rel="stylesheet"
+        href="presentacion.css"
+    >
+
+</head>
+
+
+<body>
+
+    <main class="presentacion">
+         <!-- BOTÓN PARA VOLVER A LA PÁGINA PRINCIPAL -->
+          <a href="../index.html" class="btn-atras">
+             ↩ Atrás
+            </a>
+
+        <!-- =========================
+             IMAGEN DE LA PRESENTACIÓN
+             ========================= -->
+
+        <img
+            id="diapositiva"
+            class="diapositiva"
+            src="img/1.jpg"
+            alt="Diapositiva 1"
+        >
+
+
+        <!-- =========================
+             FLECHA IZQUIERDA
+             ========================= -->
+
+        <button
+            id="anterior"
+            class="flecha flecha-izquierda"
+            aria-label="Imagen anterior"
+            hidden
+        >
+            &#10094;
+        </button>
+
+
+        <!-- =========================
+             FLECHA DERECHA
+             ========================= -->
+
+        <button
+            id="siguiente"
+            class="flecha flecha-derecha"
+            aria-label="Imagen siguiente"
+        >
+            &#10095;
+        </button>
+
+
+        <!-- =========================
+             CONTADOR
+             ========================= -->
+
+        <div
+            id="contador"
+            class="contador"
+        >
+            1 / 16
+        </div>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="presentacion.js"></script>
+
+</body>
+
+</html>

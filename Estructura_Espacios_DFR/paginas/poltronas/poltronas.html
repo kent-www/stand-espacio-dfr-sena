@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#e8e8e8">
+
+    <title>ESPACIO DFR | POLTRONAS</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- =================================
+         FONDO PRINCIPAL
+    ================================== -->
+
+    <main class="escenario">
+
+        <!-- Vídeo de fondo -->
+
+        <video
+            class="video-fondo"
+            autoplay
+            muted
+            loop
+            playsinline
+        >
+            <source src="videos/fondo.mp4" type="video/mp4">
+        </video>
+
+        <!-- Vídeo de efectos -->
+
+        <video
+            class="video-efectos"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-hidden="true"
+        >
+            <source src="videos/efectos.mp4" type="video/mp4">
+        </video>
+
+        <div class="capa-ambiente"></div>
+
+        <!-- =================================
+             BARRA SUPERIOR
+        ================================== -->
+
+        <header class="barra-superior">
+
+            <button
+                class="icono-menu"
+                id="abrirMenu"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+            <!-- LOGO -->
+
+            <a href="../../index.html#nosotros" class="logo">
+                <div class="logo-icono">
+                    <span>
+                        <img
+                            src="../../img/Logo_Principal.png"
+                            alt="Logo de ESPACIO DFR"
+                        >
+                    </span>
+                </div>
+            </a>
+
+            <div class="nombre-logo">
+                ESPACIO DFR
+            </div>
+
+            <!-- MENÚ DE ESCRITORIO -->
+
+            <nav class="navegacion-horizontal">
+
+                <a href="../../index.html">Inicio</a>
+                <a href="../../nosotros.html">Nosotros</a>
+
+                <!-- MÁS COLECCIONES -->
+
+                <div class="desplegable-colecciones">
+
+                    <button
+                        class="boton-colecciones"
+                        id="abrirColeccionesNav"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="menuColeccionesNav"
+                    >
+                        Seguir Explorando:
+                        <span class="flecha-colecciones">⌄</span>
+                    </button>
+
+                    <div
+                        class="menu-colecciones"
+                        id="menuColeccionesNav"
+                        hidden
+                    >
+                        <a href="../comedor/comedor.html">Comedores</a>
+                        <a href="../dormitorio/dormitorio.html">Dormitorios</a>
+                        <a href="../oficina/oficina.html">Oficina</a>
+                        <a href="../cocina/cocina.html">Cocina</a>
+                        <a href="../baño/baño.html">Baños</a>
+                        <a href="../cortinas y persianas/">Cortinas & Persianas</a>
+                        <a href="../multimuebles/multimuebles.html">Multimuebles</a>
+                        <a href="../bifes/">Bifes</a>
+                        <a href="../sala/sala.html">Salas</a>
+                    </div>
+
+                </div>
+
+            </nav>
+
+            <button
+                class="icono-favoritos"
+                id="abrirFavoritos"
+                aria-label="Abrir favoritos"
+                aria-expanded="false"
+            >
+                ♡
+            </button>
+
+        </header>
+
+        <!-- =================================
+             MENÚ LATERAL
+        ================================== -->
+
+        <div
+            class="fondo-panel"
+            id="fondoPanel"
+            hidden
+        ></div>
+
+        <aside
+            class="panel-lateral"
+            id="panelMenu"
+            aria-hidden="true"
+            inert
+        >
+
+            <button
+                class="cerrar-panel"
+                id="cerrarMenu"
+                aria-label="Cerrar menú"
+            >
+                ×
+            </button>
+
+            <h2>ESPACIO DFR</h2>
+
+            <p>Explora nuestros espacios</p>
+
+            <nav class="navegacion">
+
+                <button
+                    type="button"
+                    onclick="window.location.href='../../index.html'"
+                >
+                    Inicio
+                </button>
+
+                <button
+                    type="button"
+                    onclick="window.location.href='../../nosotros.html'"
+                >
+                    Sobre Nosotros
+                </button>
+
+                <!-- MENÚ MÓVIL -->
+
+                <nav
+                    class="menu-movil"
+                    id="menuMovil"
+                    aria-hidden="true"
+                >
+
+                    <!-- MÁS COLECCIONES -->
+
+                    <div class="desplegable-colecciones">
+
+                        <button
+                            class="boton-colecciones"
+                            id="abrirColeccionesMovil"
+                            type="button"
+                            aria-expanded="false"
+                            aria-controls="menuColeccionesMovil"
+                        >
+                            <h4>Seguir Explorando:</h4>
+                            <span class="flecha-colecciones">⌄</span>
+                        </button>
+
+                        <div
+                            class="menu-colecciones"
+                            id="menuColeccionesMovil"
+                            hidden
+                        >
+                            <a href="../comedor/comedor.html">Comedores</a>
+                            <a href="../oficina/oficina.html">Oficina</a>
+                            <a href="../cocina/cocina.html">Cocina</a>
+                            <a href="../baño/baño.html">Baños</a>
+                            <a href="../dormitorio/dormitorio.html">Dormitorios</a>
+                            <a href="../cortinas y persianas/">Cortinas & Persianas</a>
+                            <a href="../multimuebles/multimuebles.html">Multimuebles</a>
+                            <a href="../bifes/bifes.html">Bifes</a>
+                            <a href="../sala/sala.html">Salas</a>
+                        </div>
+
+                    </div>
+
+                </nav>
+
+            </nav>
+
+        </aside>
+
+        <!-- =================================
+             ÁREA DE VISUALIZACIÓN
+        ================================== -->
+
+        <section
+            class="zona-visual"
+            aria-label="Personalizador de poltronas"
+        >
+
+            <!-- IMAGEN ACTUAL Y PRÓXIMA IMAGEN -->
+
+            <div class="contenedor-poltrona">
+
+                <img
+                    id="imagenPoltrona"
+                    class="imagen-poltrona"
+                    src="imagenes/Poltronas/poltrona-gris.png"
+                    alt="Poltrona moderna de color gris"
+                    draggable="false"
+                >
+
+                <img
+                    id="imagenSiguiente"
+                    class="imagen-poltrona imagen-siguiente"
+                    src=""
+                    alt=""
+                    aria-hidden="true"
+                    draggable="false"
+                >
+
+                <!-- MENSAJE DE AYUDA -->
+
+                <div
+                    id="mensajeMoverPoltrona"
+                    class="mensaje-mover-poltrona"
+                    role="status"
+                    aria-live="polite"
+                >
+                    <span class="icono-movimiento">✥</span>
+
+                    <div class="texto-mensaje-movimiento">
+
+                        <strong>¡Explora tu poltrona!</strong>
+
+                        <p>Arrastra para mover la imagen</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- =================================
+                 SELECTOR GIRATORIO DE COLORES
+            ================================== -->
+
+            <aside
+                class="dial-colores"
+                id="dialColores"
+                aria-label="Selector giratorio de colores"
+            >
+
+                <div class="dial-ventana">
+
+                    <div
+                        class="lista-colores"
+                        id="listaColores"
+                    ></div>
+
+                </div>
+
+                <div class="indicador-central">
+
+                    <span>&gt;</span>
+
+                    <span
+                        class="texto-seleccionado"
+                        id="colorSeleccionado"
+                    >
+                        GRIS
+                    </span>
+
+                    <span>&lt;</span>
+
+                </div>
+
+            </aside>
+
+            <!-- =================================
+                 CONTROLES DE ZOOM
+            ================================== -->
+
+            <div
+                class="controles-zoom"
+                id="controlesZoom"
+            >
+
+                <button
+                    type="button"
+                    id="alejarPoltrona"
+                    aria-label="Reducir tamaño de la poltrona"
+                    title="Alejar"
+                >
+                    -
+                </button>
+
+                <button
+                    type="button"
+                    id="restablecerTamanoPoltrona"
+                    aria-label="Restablecer tamaño de la poltrona"
+                    title="Restablecer"
+                >
+                    ↺
+                </button>
+
+                <button
+                    type="button"
+                    id="acercarPoltrona"
+                    aria-label="Ampliar la poltrona"
+                    title="Acercar"
+                >
+                    +
+                </button>
+
+            </div>
+
+            <!-- =================================
+                 AVISO DE IMAGEN NO DISPONIBLE
+            ================================== -->
+
+            <div
+                class="aviso-imagen"
+                id="avisoImagen"
+                hidden
+            >
+                No hay una imagen configurada para esta combinación.
+            </div>
+
+        </section>
+
+        <!-- =================================
+             PANEL DE FAVORITOS
+        ================================== -->
+
+        <aside
+            class="panel-favoritos"
+            id="panelFavoritos"
+            aria-hidden="true"
+            inert
+        >
+
+            <div class="encabezado-favoritos">
+
+                <h2>♡ Favoritos</h2>
+
+                <button
+                    id="cerrarFavoritos"
+                    class="cerrar-panel"
+                    aria-label="Cerrar favoritos"
+                >
+                    ×
+                </button>
+
+            </div>
+
+            <p class="descripcion-favoritos">
+                Guarda tus combinaciones favoritas de poltronas.
+            </p>
+
+            <button
+                class="guardar-favorito"
+                id="guardarFavorito"
+                type="button"
+            >
+                + Guardar poltrona actual
+            </button>
+
+            <div
+                class="lista-favoritos"
+                id="listaFavoritos"
+            ></div>
+
+            <p
+                class="favoritos-vacios"
+                id="favoritosVacios"
+            >
+                Todavía no tienes poltronas guardadas.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <!-- =================================
+         JAVASCRIPT PRINCIPAL
+    ================================== -->
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

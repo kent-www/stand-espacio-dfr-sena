@@ -1,0 +1,1469 @@
+
+/* ============================================
+   ESPACIO DFR
+   PÁGINA DE OFICINAS
+   DISEÑO ORIGINAL - ESTRUCTURA DEFINITIVA
+============================================ */
+
+
+/* ============================================
+   1. CONFIGURACIÓN GENERAL
+============================================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --blanco: #f5f4f2;
+    --blanco-puro: #ffffff;
+    --negro: #080808;
+    --gris: #777777;
+    --marron: #70594b;
+    --azul: #1677ff;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #29221e;
+
+    overflow-x: hidden;
+}
+
+
+/* ============================================
+   2. CONTENEDOR PRINCIPAL
+============================================ */
+
+.pagina-oficinas {
+    position: relative;
+
+    width: 100%;
+    height: 100vh;
+    min-height: 650px;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    background: var(--blanco);
+
+    border: 5px solid var(--blanco);
+    border-radius: 32px;
+}
+
+
+/* ============================================
+   3. FONDO BASE
+============================================ */
+
+.fondo-pagina {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 0;
+
+    background: var(--blanco);
+}
+
+
+/* ============================================
+   4. REPRODUCTOR PRINCIPAL
+   CAPA: Z-INDEX 3
+============================================ */
+
+.contenedor-video {
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 60%;
+    height: 100%;
+
+    z-index: 3;
+
+    overflow: hidden;
+
+    background: var(--marron);
+
+    border-radius: 0 0 0 42px;
+}
+
+.video-principal {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    background: var(--marron);
+    
+}
+
+
+/* ============================================
+   5. FONDO BLANCO
+   SILUETA PRINCIPAL
+   CAPA: Z-INDEX 4
+============================================ */
+
+.fondo-blanco {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: 4;
+
+    background: linear-gradient(
+        105deg,
+        #041532,
+        #4758ee 65%,
+        #03132e
+    );
+    /*
+       SILUETA PERSONALIZADA
+
+       La zona blanca ocupa:
+       - Todo el lateral izquierdo.
+       - La parte superior del diseño.
+       - Una extensión horizontal sobre el video.
+
+       La curva inferior derecha crea
+       la entrada característica del diseño.
+    */
+
+    clip-path: polygon(
+        0 0,
+        61.5% 0,
+        61.5% 39%,
+        61.2% 40.5%,
+        60.5% 42%,
+        59.5% 43%,
+        58% 44%,
+        45% 44%,
+        43.5% 44.5%,
+        42.5% 45.5%,
+        41.8% 47%,
+        41.5% 49%,
+        41.5% 100%,
+        0 100%
+    );
+
+    pointer-events: none;
+}
+
+
+/* ============================================
+   6. ENCABEZADO
+============================================ */
+
+.encabezado {
+    position: absolute;
+
+    top: -10px;
+    left: 0;
+
+    z-index: 8;
+
+    width: 100%;
+    height: 105px;
+
+    padding: 18px 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+/* MENÚ DE NAVEGACIÓN */
+
+.menu-navegacion {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    gap: 5px;
+
+    
+
+
+    height: 72px;
+
+    padding: 8px 15px;
+
+    background: var(--blanco-puro);
+
+    border-radius: 60px;
+}
+
+.menu-navegacion a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 48px;
+
+    padding: 0 19px;
+
+    color: #555;
+
+    font-size: 15px;
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    border-radius: 40px;
+
+    transition: 0.3s ease;
+}
+
+.menu-navegacion a:hover {
+    color: var(--negro);
+
+    background: #f1f1f1;
+}
+
+.menu-navegacion .boton-colecciones {
+    color: var(--blanco-puro);
+
+    background: var(--negro);
+
+    border-radius: 60px;
+
+    padding: 10px 12px;
+
+}
+
+
+.menu-navegacion .activo {
+
+    color: var(--blanco-puro);
+
+    background: var(--azul);
+
+    border-radius: 60px;
+}
+
+/* BOTÓN DE TIENDA */
+
+.boton-tienda {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 270px;
+    height: 65px;
+
+    color: var(--blanco-puro);
+
+    background: var(--negro);
+
+    border-radius: 50px;
+
+    font-size: 15px;
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition: 0.3s ease;
+}
+
+.boton-tienda:hover {
+    background: #333;
+
+    transform: translateY(-2px);
+}
+
+
+/* ============================================
+   7. CARRUSEL DE OFICINAS
+   CAPA: Z-INDEX 5
+============================================ */
+
+.contenedor-carrusel {
+    position: absolute;
+
+    top: 12.5%;
+    left: 0;
+
+    width: 61.5%;
+    height: 29%;
+
+    z-index: 5;
+
+    padding: 0 18px;
+
+    overflow: hidden;
+
+    border-radius: 200px;
+}
+
+
+/* VENTANA DEL CARRUSEL */
+
+.carrusel-ventana {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+}
+
+
+/* CONTENEDOR DE TARJETAS */
+
+.carrusel-tarjetas {
+    display: flex;
+    align-items: stretch;
+    
+    overflow-x: hidden;
+
+    cursor: pointer;
+
+    width: max-content;
+    height: 100%;
+
+    gap: 16px;
+
+    border-radius: 30px;
+
+    transition:
+        transform 0.65s cubic-bezier(0.22, 0.8, 0.25, 1);
+
+    will-change: transform;
+}
+
+
+/* TARJETAS INDIVIDUALES */
+
+.tarjeta-oficina {
+    position: relative;
+
+    flex: 0 0 clamp(190px, 21.5vw, 285px);
+
+    width: clamp(190px, 21.5vw, 285px);
+    height: 100%;
+
+    overflow: visible;
+
+    cursor: pointer;
+
+    border: 2px solid rgba(255,255,255,0.5);
+
+    transition:
+        transform 0.35s ease,
+        border 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* IMÁGENES */
+
+.tarjeta-oficina img {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+.tarjeta-oficina:hover img {
+    transform: scale(1.06);
+}
+
+
+/* SOMBRA INFERIOR */
+
+.tarjeta-oficina::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 40% 0 0;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(0,0,0,0.75)
+    );
+
+    pointer-events: none;
+}
+
+
+/* NOMBRE DE LA OFICINA */
+
+.nombre-oficina {
+    position: absolute;
+
+    left: 10px;
+    right: 10px;
+    bottom: 16px;
+
+    z-index: 2;
+
+    color: white;
+
+    font-size: 15px;
+    text-align: center;
+
+    text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+}
+
+
+/* TARJETA SELECCIONADA */
+
+.tarjeta-oficina.activa {
+    border: 3px solid var(--azul);
+
+    box-shadow:
+        0 0 0 3px rgba(22,119,255,0.15),
+        0 0 18px rgba(22,119,255,0.65);
+
+    transform: scale(1.015);
+}
+
+
+/* ============================================
+   8. FLECHAS DEL CARRUSEL
+============================================ */
+
+.flecha-oficina {
+    position: absolute;
+
+    top: 50%;
+
+    z-index: 6;
+
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--negro);
+
+    background: white;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 19px;
+
+    cursor: pointer;
+
+    transform: translateY(-50%);
+
+    transition: 0.3s ease;
+}
+
+.flecha-oficina:hover {
+    background: #eaeaea;
+
+    transform: translateY(-50%) scale(1.08);
+}
+
+.flecha-oficina.izquierda {
+    left: 28px;
+}
+
+.flecha-oficina.derecha {
+    right: 28px;
+}
+
+
+/* ============================================
+   9. CONTENIDO PRINCIPAL
+============================================ */
+
+.contenido-oficinas {
+    position: absolute;
+
+    left: 25px;
+    top: 44%;
+
+    z-index: 5;
+
+    width: 39%;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* TÍTULO */
+
+.texto-principal h1 {
+    max-width: 550px;
+
+    color: var(--negro);
+
+    font-size: clamp(45px, 5.3vw, 78px);
+
+    font-weight: 750;
+
+    line-height: 0.98;
+
+    letter-spacing: -3px;
+
+
+    margin: 22px 0 18px;
+    font-size: clamp(38px, 4.2vw, 65px);
+    line-height: .99;
+    letter-spacing: -2.5px;
+}
+
+
+/* DESCRIPCIÓN */
+
+.texto-principal p {
+    max-width: 490px;
+
+    margin-top: 25px;
+
+    color: #fdf8f8;
+
+    font-size: clamp(15px, 1.55vw, 21px);
+
+    line-height: 1.35;
+}
+
+
+/* ============================================
+   10. ETIQUETAS INFERIORES
+============================================ 
+
+.etiquetas-oficinas {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: clamp(35px, 10vh, 110px);
+}
+
+.etiquetas-oficinas span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 43px;
+
+    padding: 0 17px;
+
+    color: #444;
+
+    font-size: 14px;
+
+    border: 1px solid #bcbcbc;
+
+    border-radius: 30px;
+
+    background: transparent;
+
+    transition: 0.3s ease;
+}
+
+.etiquetas-oficinas span:hover {
+    color: white;
+
+    background: var(--negro);
+
+    border-color: var(--negro);
+}
+
+*/
+/* ============================================
+   11. INDICADORES DEL VIDEO
+============================================ 
+
+.indicadores-video {
+    position: absolute;
+
+    top: 44%;
+    left: 41%;
+
+    z-index: 6;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.indicador {
+    width: 60px;
+    height: 60px;
+
+    color: white;
+
+    background: transparent;
+
+    border: 1px solid rgba(255,255,255,0.4);
+
+    border-radius: 50%;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.indicador.activo {
+    color: #555;
+
+    background: white;
+
+    border-color: white;
+}
+
+.indicador:hover {
+    border-color: white;
+}
+*/
+
+/* ============================================
+   12. ETIQUETAS FLOTANTES
+============================================ 
+
+.etiqueta-coleccion,
+.etiqueta-video {
+    position: absolute;
+
+    z-index: 6;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 14px 22px;
+
+    color: #333;
+
+    background: white;
+
+    border-radius: 40px;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+.etiqueta-coleccion {
+    top: 37%;
+
+    right: 5%;
+}
+
+.etiqueta-video {
+    bottom: 22%;
+
+    right: 38%;
+}
+
+.punto {
+    flex-shrink: 0;
+
+    width: 7px;
+    height: 7px;
+
+    background: var(--negro);
+
+    border-radius: 50%;
+}
+
+*/
+/* ============================================
+   13. BORDE EXTERIOR
+============================================ */
+
+.pagina-oficinas::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 10;
+
+    border: 2px solid rgba(255,255,255,0.85);
+
+    border-radius: 28px;
+
+    pointer-events: none;
+}
+
+
+/* ============================================
+   14. PANTALLAS MEDIANAS
+============================================ */
+
+@media (min-width: 768px) and (max-width: 1100px) {
+
+    .encabezado {
+        padding: 15px;
+    }
+
+    .menu-navegacion {
+        width: 66%;
+
+        gap: 2px;
+    }
+
+    .menu-navegacion a {
+        padding: 0 9px;
+
+        font-size: 12px;
+    }
+
+    .boton-tienda {
+        width: 190px;
+
+        font-size: 13px;
+    }
+
+    .fondo-blanco {
+        clip-path: polygon(
+            0 0,
+            62% 0,
+            62% 39%,
+            60% 43%,
+            58% 44%,
+            45% 44%,
+            42% 47%,
+            42% 100%,
+            0 100%
+        );
+    }
+
+    .contenedor-carrusel {
+        width: 62%;
+    }
+
+    .tarjeta-oficina {
+        flex-basis: 210px;
+        width: 210px;
+    }
+
+    .contenido-oficinas {
+        top: 45%;
+
+        width: 39%;
+    }
+
+    .texto-principal h1 {
+        font-size: 52px;
+    }
+
+    .texto-principal p {
+        font-size: 17px;
+    }
+
+    .etiquetas-oficinas {
+        margin-top: 45px;
+    }
+
+    .indicadores-video {
+        left: 41%;
+    }
+
+}
+
+
+/* ============================================
+   15. MÓVILES
+============================================ */
+
+@media (max-width: 767px) {
+
+    .pagina-oficinas {
+        height: auto;
+
+        min-height: 100vh;
+
+        border-radius: 20px;
+    }
+
+
+    /* ENCABEZADO */
+
+    .encabezado {
+        position: absolute;
+/*
+        top: -870px;
+*/
+        height: 80px;
+
+        padding: 10px;
+
+
+        display: flex;
+    align-items: center;
+    justify-content: space-between;
+    }
+
+
+
+    .menu-navegacion {
+        width: 100%;
+
+        height: 55px;
+
+       transform: translateX(10px) translateY(10px);
+
+        justify-content: flex-start;
+
+        gap: 5px;
+
+        z-index: 2000;
+    }
+
+
+    
+    .menu-navegacion a {
+        flex-shrink: 0;
+
+        height: 40px;
+
+        padding: 0 15px;
+
+        font-size: 12px;
+    }
+
+
+    .menu-navegacion h4 {
+
+        font-size: 12px;
+    }
+
+
+
+
+    .menu-navegacion .boton-colecciones {
+    color: var(--blanco-puro);
+
+    background: var(--negro);
+
+    border-radius: 60px;
+
+    padding: 3px 12px;
+
+}
+
+    .boton-tienda {
+        display: none;
+    }
+
+
+    /* FONDO BLANCO */
+
+    .fondo-blanco {
+        clip-path: none;
+
+        width: 100%;
+        height: 440px;
+
+        border-radius: 0 0 35px 35px;
+    }
+
+
+    /* CARRUSEL */
+
+    .contenedor-carrusel {
+        top: 95px;
+
+        width: 100%;
+        height: 220px;
+
+        padding: 0 12px;
+    }
+
+    .tarjeta-oficina {
+        flex: 0 0 210px;
+
+        width: 210px;
+        height: 200px;
+    }
+
+    .flecha-oficina {
+        width: 42px;
+        height: 42px;
+    }
+
+    .flecha-oficina.izquierda {
+        left: 15px;
+    }
+
+    .flecha-oficina.derecha {
+        right: 15px;
+    }
+
+
+    /* TEXTO */
+
+    .contenido-oficinas {
+        top: 335px;
+
+        left: 20px;
+
+        width: calc(100% - 40px);
+    }
+
+    .texto-principal{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    padding: 0px 10px;
+    gap: 15px;
+    transform:translateY(-62px)
+}
+
+    .texto-principal h1 {
+        font-size: clamp(38px, 1vw, 55px);
+
+        letter-spacing: -5px;
+        
+        transform: translateY(6px);
+    }
+
+    .texto-principal p {
+        margin-top: 12px;
+
+        font-size: 16px;
+
+        transform:translateY(-32px)
+    }
+
+
+    /* ETIQUETAS */
+
+    .etiquetas-oficinas {
+        margin-top: 20px;
+
+        gap: 7px;
+    }
+
+    .etiquetas-oficinas span {
+        min-height: 35px;
+
+        padding: 0 12px;
+
+        font-size: 11px;
+    }
+
+
+    /* VIDEO */
+
+    .contenedor-video {
+        position: relative;
+
+        top: auto;
+        right: auto;
+
+        margin-top: 440px;
+
+        width: 100%;
+        height: 430px;
+
+        z-index: 3;
+
+        border-radius: 30px;
+    }
+
+
+    /* INDICADORES */
+
+    .indicadores-video {
+        top: 460px;
+
+        left: 15px;
+
+        flex-direction: row;
+    }
+
+    .indicador {
+        width: 40px;
+        height: 40px;
+
+        font-size: 12px;
+    }
+
+
+    /* ETIQUETAS FLOTANTES */
+
+    .etiqueta-coleccion {
+        top: 455px;
+
+        right: 15px;
+
+        padding: 10px 14px;
+
+        font-size: 11px;
+    }
+
+    .etiqueta-video {
+        display: none;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   DESPLEGABLE DE COLECCIONES - ENCABEZADO
+========================================= */
+
+.desplegable-colecciones {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+
+/* Botón */
+
+.boton-colecciones {
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 3px 12px;
+
+    border: none;
+    background: transparent;
+
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+
+    cursor: pointer;
+
+    transition: color 0.25s ease;
+
+}
+
+
+/* Flecha */
+
+.flecha-colecciones {
+    display: inline-block;
+
+    transition: transform 0.25s ease;
+}
+
+.boton-colecciones[aria-expanded="true"]
+.flecha-colecciones {
+
+    transform: rotate(180deg);
+
+}
+
+
+/* Menú desplegable 
+
+.menu-colecciones {
+    position: absolute;
+
+    top: calc(100% + 12px);
+    left: 20px;
+    
+
+    width: 235px;
+
+    max-height: 350px;
+    overflow-y: auto;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border: 1px solid rgba(0, 0, 0, 0.08);
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.12);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    z-index: 100;
+
+    animation: aparecerColecciones 0.2s ease;
+}
+
+
+/* Enlaces */
+
+.menu-colecciones a {
+
+    display: block;
+
+    padding: 12px 14px;
+
+    border-radius: 9px;
+
+    color: #222;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition:
+        background 0.2s ease,
+        padding-left 0.2s ease;
+
+}
+
+.menu-colecciones a:hover {
+
+    background: rgba(71, 120, 173, 0.12);
+
+    padding-left: 20px;
+
+}
+
+
+/* Animación */
+
+@keyframes aparecerColecciones {
+
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Control de hidden */
+
+.menu-colecciones[hidden] {
+    display: none;
+}
+
+
+
+
+
+
+
+/* =========================================
+   DESPLEGABLE DE COLECCIONES - ENCABEZADO
+========================================= */
+
+.desplegable-colecciones {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+
+/* Botón */
+
+.boton-colecciones- {
+
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 10px 12px;
+
+    border: none;
+    background: transparent;
+
+    color: rgba(255, 255, 255, 0.78);
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: color 0.25s ease;
+
+}
+
+
+
+/* Flecha */
+
+.flecha-colecciones {
+    display: inline-block;
+
+    transition: transform 0.25s ease;
+}
+
+.boton-colecciones[aria-expanded="true"]
+.flecha-colecciones {
+
+    transform: rotate(180deg);
+
+}
+
+
+/* Menú desplegable */
+
+.menu-colecciones {
+    position: absolute;
+
+    top: calc(100% + -8px);
+    /*
+    left: 25px;
+    */
+
+    width: 235px;
+
+    max-height: 200px;
+    overflow-y: auto;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border: 1px solid rgba(0, 0, 0, 0.08);
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.12);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    z-index: 100;
+
+    animation: aparecerColecciones 0.2s ease;
+}
+
+
+/* Enlaces */
+
+.menu-colecciones a {
+
+    display: block;
+
+    padding: 12px 14px;
+
+    border-radius: 9px;
+
+    color: #222;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition:
+        background 0.2s ease,
+        padding-left 0.2s ease;
+
+}
+
+.menu-colecciones a:hover {
+
+    background: rgba(71, 120, 173, 0.12);
+
+    padding-left: 20px;
+
+}
+
+
+/* Animación */
+
+@keyframes aparecerColecciones {
+
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Control de hidden */
+
+.menu-colecciones[hidden] {
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   COLECCIONES DENTRO DEL MENÚ MÓVIL
+========================================= */
+
+@media screen and (max-width: 767px) {
+
+    .menu-movil .desplegable-colecciones {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        position: relative;
+    }
+
+    /* Botón principal */
+
+    .menu-movil .boton-colecciones {
+        display: flex;
+        width: 100%;
+        min-height: 47px;
+        align-items: center;
+        justify-content: space-between;
+
+        padding: 14px 20px;
+
+        border: none;
+        border-bottom: 1px solid #eeeeee;
+        border-radius: 3px;
+
+        background: #0f0f0f;
+
+        font-family: inherit;
+        font-size: inherit;
+        font-size: 14px;
+        text-align: left;
+
+        box-shadow: none;
+    }
+
+    .menu-movil .boton-colecciones:hover {
+        background: #7a757593;
+        color: #000000;
+    }
+
+    .menu-movil .boton-colecciones[aria-expanded="false"] {
+      background: transparent;
+      color: #ffffffc7
+    }
+
+    .menu-movil .boton-colecciones {
+        background: #13121293;
+    }
+
+    /* Flecha */
+
+    .menu-movil .flecha-colecciones {
+        transition: transform 0.25s ease;
+    }
+
+    /* Lista desplegable */
+
+    .menu-movil .menu-colecciones {
+        position: static;
+        display: flex;
+        flex-direction: column;
+
+        width: 100%;
+        max-height: 260px;
+        overflow-y: auto;
+
+        margin: 0;
+        padding: 0;
+
+        border: none;
+        border-radius: 0;
+
+        background: #050505;
+        box-shadow: none;
+
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+
+        animation: none;
+    }
+
+    /* Enlaces */
+
+    .menu-movil .menu-colecciones a {
+        display: flex;
+        width: 100%;
+
+        align-items: center;
+        justify-content: flex-start;
+
+        padding: 14px 35px;
+
+        border-bottom: 1px solid #4d4949;
+
+        background: #0c0c0c;
+        color: #868383;
+
+        font-size: 14px;
+    }
+
+    .menu-movil .menu-colecciones a:hover {
+        background: #000000;
+    }
+
+    /* Ocultar correctamente */
+
+    .menu-movil .menu-colecciones[hidden] {
+        display: none !important;
+    }
+
+}

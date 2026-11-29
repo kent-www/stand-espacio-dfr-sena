@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <script>
+
+        const ultimoIntro = localStorage.getItem("ultimoIntro");
+
+        const ahora = Date.now();
+
+        const quinceMinutos = 15 * 60 * 1000;
+
+        if (
+            !ultimoIntro ||
+            ahora - parseInt(ultimoIntro) >= quinceMinutos
+        ) {
+
+            window.location.replace("../intro.html");
+
+        }
+
+    </script>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Espacio DFR - Diseño, fabricación y comercialización de muebles para transformar tus espacios.">
+
+    <title>Espacio DFR | Muebles que se sienten como hogar</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+    <!-- =====================================================
+         BARRA SUPERIOR
+    ====================================================== -->
+
+    <div class="barra-superior">
+
+        <div class="barra-item">
+            <span class="icono">🚚</span>
+            <span>Envío gratis en todos los pedidos superiores a $320</span>
+        </div>
+
+        <div class="barra-item">
+            <span class="icono">↩</span>
+            <span>Devoluciones fáciles en 30 días</span>
+        </div>
+
+        <div class="barra-item">
+            <span class="icono">☎</span>
+            <span>¿Necesitas ayuda? (+57) ##########</span>
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         NAVEGACIÓN
+    ====================================================== -->
+
+    <header class="navbar">
+
+        <div class="navbar-contenido">
+
+            <!-- LOGO -->
+
+            <a href="img/Logo_Principal.png" class="logo">
+
+                <div class="logo-icono">
+                    <span>
+                        <img
+                            src="img/Logo_Principal.png"
+                            alt="Dormitorio moderno Espacio DFR"
+                        >
+                    </span>
+                </div>
+
+                <div class="logo-texto">
+                    <h1>ESPACIO DFR</h1>
+                    <p>DISEÑO • FABRICACIÓN • RESTAURACIÓN</p>
+                </div>
+
+            </a>
+
+
+            <!-- MENÚ -->
+
+            <nav class="menu" id="menu-navegacion">
+
+                <a href="#inicio">
+                    Inicio
+                </a>
+
+                <a href="#colecciones">
+                    Colecciones
+                    <span>⌄</span>
+                </a>
+
+                <a href="#ambientes">
+                    Ambientes
+                    <span>⌄</span>
+                </a>
+
+                <a href="#nosotros">
+                    Nosotros
+                </a>
+
+                <a href="#inspiracion">
+                    Inspiración
+                </a>
+
+                <a href="#ofertas" class="ofertas">
+                    Contactanos
+                </a>
+
+            </nav>
+
+
+            <!-- ICONOS -->
+<!--
+            <div class="acciones">
+
+                <button class="boton-icono" id="botonBuscar" aria-label="Buscar">
+                    🔍
+                </button>
+            -->
+                <!-- =================link de whatsapp==================== -->
+
+               <button class="boton-icono" id="botonWhatsApp" aria-label="WhatsApp"
+               onclick="window.location.href=''">
+
+               <img src="img/whatsApp.png" alt="WhatsApp">
+
+                </button>
+<!--
+                <button class="menu-movil" id="menuMovil">
+                    ☰
+                </button>
+            -->
+                <!-- BOTÓN DEL MENÚ -->
+                 <button
+                 class="menu-movil"
+                 id="menuMovil"
+                 aria-label="Abrir menú"
+                 aria-expanded="false"
+                 aria-controls="menu-navegacion">
+                 <span></span>
+                 <span></span>
+                 <span></span>
+                 </button>
+
+    </header>
+
+
+    <!-- =====================================================
+         BUSCADOR
+    ====================================================== -->
+
+    <div class="buscador" id="buscador">
+
+        <div class="buscador-contenido">
+
+            <input
+                type="text"
+                id="inputBusqueda"
+                placeholder="¿Qué necesitas crear con nosotros?"
+            >
+
+            <button id="cerrarBusqueda">
+                ✕
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="img/hero_found.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero-contenido">
+
+                <div class="hero-texto">
+
+                    <span class="hero-etiqueta">
+                        DISEÑO ATEMPORAL & VIDA MODERNA.
+                    </span>
+
+                    <h2>
+                        Muebles que
+                        <span>se sienten como hogar</span>
+                    </h2>
+
+                    <p>
+                        Diseñamos muebles fabricados
+                        para cada espacio que necesites.
+                        <br>
+                        Hechos para ser amados por años.
+                    </p>
+
+                    <div class="hero-botones">
+
+                        <a href="#ambientes" class="btn btn-principal">
+                            SOLOCITAR COTIZACIÓN
+                        </a>
+
+                        <a href="#colecciones" class="btn btn-secundario">
+                            EXPLORAR SERVICIOS
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             BENEFICIOS
+        ====================================================== -->
+
+        <section class="beneficios">
+
+            <div class="beneficio">
+
+                <div class="beneficio-icono">
+                    🚚
+                </div>
+
+                <div>
+                    <h3>Envío gratis</h3>
+                    <p>En pedidos superiores a $320</p>
+                </div>
+
+            </div>
+
+
+            <div class="beneficio">
+
+                <div class="beneficio-icono">
+                    ↩
+                </div>
+
+                <div>
+                    <h3>Devoluciones en 30 días</h3>
+                    <p>Sin complicaciones</p>
+                </div>
+
+            </div>
+
+
+            <div class="beneficio">
+
+                <div class="beneficio-icono">
+                    🔒
+                </div>
+
+                <div>
+                    <h3>Pagos seguros</h3>
+                    <p>Tus compras 100% protegidas</p>
+                </div>
+
+            </div>
+
+
+            <div class="beneficio">
+
+                <div class="beneficio-icono">
+                    🎧
+                </div>
+
+                <div>
+                    <h3>Soporte experto</h3>
+                    <p>Estamos para ayudarte</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             COLECCIONES
+        ====================================================== --->
+
+        <section class="colecciones" id="colecciones">
+
+            <div class="titulo-seccion">
+
+                <span>
+                    DESCUBRE ESPACIO DFR
+                </span>
+
+                <h2>
+                    Colecciones destacadas que sirven como Inspiración
+                </h2>
+
+                <p>
+                    Descubre nuestras colecciones diseñadas para
+                    transformar cada espacio de tu hogar. <h1>← →</h1>
+                </p>
+
+            </div>
+<!---
+
+            <div class="grid-colecciones">
+
+
+                -- SALAS 
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/sala.jpg"
+                            alt="Sala moderna Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/sala/sala.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Salas
+                        </h3>
+
+                        <p>
+                            Comodidad y elegancia para compartir.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DORMITORIOS
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/dormitorio.jpg"
+                            alt="Dormitorio moderno Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/dormitorio/dormitorio.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Dormitorios
+                        </h3>
+
+                        <p>
+                            Diseños para descansar y desconectarte.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- COMEDORES
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/comedor.jpg"
+                            alt="Comedor moderno Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/comedor/comedor.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Comedores
+                        </h3>
+
+                        <p>
+                            Espacios para compartir momentos.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- OFICINA 
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/oficina.jpg"
+                            alt="Oficina moderna Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/oficina/oficina.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Oficina
+                        </h3>
+
+                        <p>
+                            Funcionalidad y diseño para trabajar mejor.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Cocina 
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/dormitorio.jpg"
+                            alt="Cocina moderna Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/dormitorio/dormitorio.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Cocina
+                        </h3>
+
+                        <p>
+                            Espacios para preparar y disfrutar del proceso con Comodidad
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!--Baños 
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/dormitorio.jpg"
+                            alt="Baño moderno Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/dormitorio/dormitorio.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Baños
+                        </h3>
+
+                        <p>
+                            Diseños esteticos y espacios para una gran Comodidad.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Poltronas
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/dormitorio.jpg"
+                            alt="Poltronas moderna Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/dormitorio/dormitorio.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Poltronas
+                        </h3>
+
+                        <p>
+                            Espacios para preparar y disfrutar del proceso con Comodidad
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Cortinas y Percianas 
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/dormitorio.jpg"
+                            alt="Cortinas y Percianas moderna Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/dormitorio/dormitorio.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Cortinas y Persianas
+                        </h3>
+
+                        <p>
+                            Espacios para preparar y disfrutar del proceso con Comodidad
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Multimuebles 
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/dormitorio.jpg"
+                            alt="Cocina moderna Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/dormitorio/dormitorio.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Multimuebles
+                        </h3>
+
+                        <p>
+                            Espacios para preparar y disfrutar del proceso con Comodidad
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Bifes 
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/dormitorio.jpg"
+                            alt="Bifes moderno Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/dormitorio/dormitorio.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Bifes
+                        </h3>
+
+                        <p>
+                            Espacios para preparar y disfrutar del proceso con Comodidad
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        -->
+
+
+            <div class="contenedor-carrusel">
+                <button class="flecha-carrusel izquierda" aria-label="Anterior">
+                    &#10094;
+                </button>
+                <div class="grid-colecciones">
+                    <!-- AQUÍ VAN TUS 10 TARJETAS article -->
+
+
+                    
+                     <!-- SALAS -->
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/sala.jpg"
+                            alt="Sala moderna Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/sala/sala.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Salas
+                        </h3>
+
+                        <p>
+                            Comodidad y elegancia para compartir.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DORMITORIOS -->
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/dormitorio.jpg"
+                            alt="Dormitorio moderno Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/dormitorio/dormitorio.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Dormitorios
+                        </h3>
+
+                        <p>
+                            Diseños para descansar y desconectarte.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COMEDORES -->
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/comedor.jpg"
+                            alt="Comedor moderno Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/comedor/comedor.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Comedores
+                        </h3>
+
+                        <p>
+                            Espacios para compartir momentos.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- OFICINA -->
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/oficina.jpg"
+                            alt="Oficina moderna Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/oficina/oficina.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Oficina
+                        </h3>
+
+                        <p>
+                            Funcionalidad y diseño para trabajar mejor.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Cocina -->
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/cocina.jpg"
+                            alt="Cocina moderna Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/cocina/cocina.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Cocina
+                        </h3>
+
+                        <p>
+                            Espacios para preparar y disfrutar del proceso con Comodidad
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!--Baños -->
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/Baños.jpg"
+                            alt="Baño moderno Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/baño/baño.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Baños
+                        </h3>
+
+                        <p>
+                            Diseños esteticos y espacios de bienestar para un gran Confort.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Poltronas-->
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/poltronas.jpg"
+                            alt="Poltronas moderna Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/poltronas/poltronas.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Poltronas
+                        </h3>
+
+                        <p>
+                            Diseños comodos y elegantes que expresan tu personalidad para tu hogar
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Cortinas y Percianas -->
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <!--<img
+                            src="img/Cortinas_y_Persianas.mp4"
+                            alt="Cortinas y Percianas moderna Espacio DFR"
+                        >-->
+                        <video class="video-cortinasypersianas" autoplay muted loop playsinline>
+                            <source src="img/Cortinas_y_Persianas.mp4" type="video/mp4">
+                        </video>
+                        
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/cortinas y persianas/cortinas&persianas.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Cortinas y Persianas
+                        </h3>
+
+                        <p>
+                            Estructuras que brindan privacidad, control y un toque de Elegancia
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Multimuebles -->
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <!--<img
+                            src="img/dormitorio.jpg"
+                            alt="Cocina moderna Espacio DFR"
+                        >-->
+
+                        <video class="video-multimuebles" autoplay muted loop playsinline>
+                            <source src="img/Multimuebles.mp4" type="video/mp4">
+                        </video>
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/multimuebles/multimuebles.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Multimuebles
+                        </h3>
+
+                        <p>
+                            Estructuras versatiles que combinan Elegenacia, Orden y Funcionalidad en cada espacio
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Bifes -->
+
+                <article class="tarjeta">
+
+                    <div class="tarjeta-imagen">
+
+                        <img
+                            src="img/bifes.jpg"
+                            alt="Bifes moderno Espacio DFR"
+                        >
+
+                        <div class="tarjeta-overlay">
+
+                            <a href="paginas/bifes/bifes.html">
+                                Explorar colección →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="tarjeta-info">
+
+                        <span>
+                            COLECCIÓN
+                        </span>
+
+                        <h3>
+                            Bifes
+                        </h3>
+
+                        <p>
+                            Estructuras que destacan por su diseños y funcionalidad para organizar y decorar tus espacios
+                        </p>
+
+                    </div>
+
+                </article>
+                </div>
+                <button class="flecha-carrusel derecha" aria-label="Siguiente">
+                    &#10095;
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             NOSOTROS
+        ====================================================== -->
+
+        <section class="nosotros" id="nosotros">
+
+            <div class="nosotros-video">
+
+                <video class="nosotros-video" autoplay muted loop playsinline>
+                    <source src="img/nosotros.mp4" type="video/mp4">
+                </video>
+
+                <!--<img
+                    src="img/background_22.jpg"
+                    alt="Muebles Espacio DFR"
+                >-->
+
+            </div>
+
+
+            <div class="nosotros-texto">
+
+                <span>
+                    SOBRE NOSOTROS
+                </span>
+
+                <h2>
+                    Creamos muebles.
+                    <br>
+                    Transformamos espacios.
+                </h2>
+
+                <p>
+                    En Espacio DFR diseñamos y fabricamos muebles
+                    pensando en las personas, sus hogares y sus
+                    necesidades.
+                </p>
+
+                <p>
+                    Combinamos diseño, calidad y funcionalidad para
+                    crear piezas que acompañen cada momento de tu vida.
+                </p>
+
+                <a href="Sobre_la-empresa_Espacio_DFR/nosotros.html" class="btn btn-principal">
+                    CONÓCENOS
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             PERSONALIZACIÓN
+        ====================================================== -->
+
+        <section class="personalizado" id="ambientes">
+
+            <div class="personalizado-contenido">
+
+                <span>
+                    DISEÑADO PARA TI
+                </span>
+
+                <h2>
+                    Tu espacio.
+                    <br>
+                    Tu estilo.
+                    <br>
+                    Tu mueble.
+                </h2>
+
+                <p>
+                    Creamos muebles personalizados para que cada
+                    rincón de tu hogar tenga tu propia identidad.
+                </p>
+
+                <a href="#" class="btn btn-blanco">
+                    SOLICITAR COTIZACIÓN
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             INSPIRACIÓN
+        ====================================================== -->
+
+        <section class="inspiracion" id="inspiracion">
+            <video class="inspiracion-video" autoplay muted loop playsinline>
+                <source src="img/background_33.mp4" type="video/mp4">
+            </video>
+
+            <div class="titulo-seccion">
+
+                <span>
+                    <h2>
+                    ESPACIO DFR
+                    </h2>
+                </span>
+
+                <h2>
+                    Inspiración para tu hogar
+                </h2>
+
+                <p>
+                    Ideas para crear espacios únicos, cómodos
+                    y llenos de personalidad.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             OFERTAS
+        ====================================================== -->
+
+        <section class="ofertas-seccion" id="ofertas">
+
+            <div>
+
+                <span>
+                </span>
+
+                <h2>
+                    ¿Ya tienes una idea para transformar tu espacio?
+                </h2>
+
+                <p>
+                   Escríbenos y descubre todo lo que Espacio DFR puede hacer por ti.
+                </p>
+                
+                <!-- =================link de whatsapp==================== -->
+                <button class="btn btn-principal" 
+                onclick="window.location.href='https://a'">
+                    Contactanos
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div class="footer-contenido">
+
+
+            <div class="footer-columna">
+
+                <div class="footer-logo">
+                    ESPACIO DFR
+                </div>
+
+                <p>
+                    Diseño, fabricación y restauracion
+                    para transformar tus espacios.
+                </p>
+
+            </div>
+
+
+            <div class="footer-columna">
+
+                <h3>
+                    Empresa
+                </h3>
+
+                <a href="#nosotros">
+                    Nosotros
+                </a>
+                <!-- =================link de whatsapp==================== -->
+                <a href="">
+                    Contacto
+                </a>
+
+                <p>
+                    <h5>
+                        Nuestras Redes Sociales:
+                    </h5>
+                </p>
+                <!-- =================link de Facebook==================== -->
+
+               <button class="boton-icono" id="botonFacebook" aria-label="Facebook"
+               onclick="window.location.href='https://www.facebook.com/espaciosdfr'">
+
+               <img src="img/facebook.png" alt="FABRICACIÓN">
+
+                </button>
+
+
+                <!-- =================link de Instagram==================== -->
+
+               <button class="boton-icono" id="botonInstagram" aria-label="Instagram"
+               onclick="window.location.href='https://www.instagram.com/espaciosdfr.barranquilla?srtk=cDA4bGN3eWF3Z3Fw'">
+
+               <img src="img/instagram.png" alt="Instagram">
+
+                </button>
+
+
+                <!-- =================link de Youtube==================== -->
+
+               <button class="boton-icono" id="botonYoutube" aria-label="Youtube"
+               onclick="window.location.href=''">
+
+               <img src="img/youtube.png" alt="Youtube">
+
+                </button>
+
+
+            </div>
+
+
+            <div class="footer-columna">
+
+                <h3>
+                    Productos
+                </h3>
+
+                <a href="#colecciones">
+                    Salas
+                </a>
+
+                <a href="#colecciones">
+                    Dormitorios
+                </a>
+
+                <a href="#colecciones">
+                    Comedores
+                </a>
+
+                <a href="#colecciones">
+                    Oficina
+                </a>
+
+            </div>
+
+
+            <div class="footer-columna">
+
+                <h3>
+                    Atención
+                </h3>
+
+                <p>
+                    WhatsApp
+                </p>
+
+                <p>
+                    (+57) ##########
+                </p>
+
+                <p>
+                    Lunes - Sábado
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Espacio DFR. Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- =====================================================
+         OSCURECER PANTALLA
+    ====================================================== -->
+
+    <div
+        class="overlay"
+        id="overlay">
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

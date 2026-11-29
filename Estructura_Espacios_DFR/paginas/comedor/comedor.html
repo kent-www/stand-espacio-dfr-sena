@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Comedores | ESPACIO DFR</title>
+
+    <link rel="stylesheet" href="css/comedor.css">
+</head>
+
+<body>
+
+    <!-- ========================================
+         FONDOS DE VIDEO ADAPTATIVOS
+    ========================================= -->
+
+    <div class="fondo">
+        <video
+            id="video-pc"
+            class="video-fondo video-pc"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-hidden="true">
+            <source src="../../img/hero_found.mp4" type="video/mp4">
+        </video>
+
+        <video
+            id="video-movil"
+            class="video-fondo video-movil"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-hidden="true">
+            <source src="../../img/hero_found.mp4" type="video/mp4">
+        </video>
+
+        <div class="fondo-sombra"></div>
+    </div>
+
+    
+<!-- ========================================
+     ENCABEZADO
+========================================= -->
+
+<header class="encabezado">
+
+    <!-- LOGO + LOGOTIPO -->
+    <a href="../../index.html#nosotros" class="logo" aria-label="Volver al inicio">
+
+        <div class="logo-icono">
+            <img
+                src="img/Logo_Principal.png"
+                alt="Logo de Espacio DFR"
+            >
+        </div>
+
+        <span class="logo-texto">ESPACIO DFR</span>
+
+    </a>
+
+    <!-- TÍTULO PARA MÓVILES -->
+    <div class="titulo-movil">
+        COMEDORES
+    </div>
+    
+    <!-- BOTÓN DEL MENÚ -->
+    <button
+        class="boton-menu"
+        id="boton-menu"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="menu-navegacion">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+    
+
+    <!-- NAVEGACIÓN -->
+    <nav class="menu-navegacion" id="menu-navegacion">
+
+        <a href="../../index.html">INICIO</a>
+        <a href="../../nosotros.html">SOBRE NOSOTROS</a>
+
+        <!-- MENÚ MÓVIL -->
+         <nav class="menu-movil" id="menuMovil" aria-hidden="true">
+        
+        
+        <!-- MÁS COLECCIONES -->
+        <div class="desplegable-colecciones">
+
+            <button
+                class="boton-colecciones"
+                id="abrirColeccionesNav"
+                type="button"
+                aria-expanded="false"
+                aria-controls="menuColeccionesNav">
+
+                <h4>Seguir Explorando:</h4>
+
+                <span class="flecha-colecciones">⌄</span>
+
+            </button>
+
+            <div
+                class="menu-colecciones"
+                id="menuColeccionesNav"
+                hidden>
+
+                <a href="../oficina/oficina.html">Oficina</a>
+                <a href="../cocina/cocina.html">Cocina</a>
+                <a href="../baño/baño.html">Baños</a>
+                <a href="../poltronas/poltronas.html">Poltronas</a>
+                <a href="../cortinas y persianas/cortinas&persianas.html">Cortinas & Persianas</a>
+                <a href="..//multimuebles/multimuebles.html">Multimuebles</a>
+                <a href="..//bifes/bifes.html">Bifes</a>
+                <a href="../sala/sala.html">Salas</a>
+                <a href="../dormitorio/dormitorio.html">Dormitorios</a>
+
+            </div>
+
+        </div>
+
+
+        
+
+
+
+    
+
+
+
+
+        <!-- Añadare aquí otras secciones cuando sean necesaria y disponibles -->
+
+    </nav>
+
+</header>
+
+    <!-- ========================================
+         CONTENIDO PRINCIPAL
+    ========================================= -->
+
+    <main class="pagina-comedores">
+
+        <section class="seccion-galeria" aria-label="Galería de inspiración para comedores">
+
+            <div class="encabezado-galeria">
+
+                <span class="etiqueta-superior">ESPACIOS · DISEÑO · INSPIRACIÓN</span>
+
+                <h1>COMEDORES</h1>
+
+                <p class="subtitulo">
+                    Inspírate, Imagina, Y trae tu Espacio a la Realidad.
+                </p>
+
+            </div>
+
+
+            <!-- ========================================
+                 GALERÍA 3D
+            ========================================= -->
+
+            <div class="galeria" id="galeria">
+
+                <div
+                    class="rueda"
+                    id="rueda"
+                    role="region"
+                    aria-label="Galería circular de comedores"
+                    aria-roledescription="carrusel">
+
+                    <!--
+                        Las imágenes se generan automáticamente
+                        desde comedor.js.
+                    -->
+
+                </div>
+
+            </div>
+
+
+            <!-- ========================================
+                 CONTROLES
+            ========================================= -->
+
+            <div class="controles-galeria">
+
+                <button
+                    class="boton-flecha"
+                    id="anterior"
+                    aria-label="Ver comedor anterior">
+
+                    <span aria-hidden="true">←</span>
+
+                </button>
+
+                <div class="indicador">
+
+                    <span id="numero-actual">01</span>
+
+                    <span class="separador">/</span>
+
+                    <span id="numero-total">00</span>
+
+                </div>
+
+                <button
+                    class="boton-flecha"
+                    id="siguiente"
+                    aria-label="Ver siguiente comedor">
+
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- ========================================
+                 INDICACIÓN DE NAVEGACIÓN
+            ========================================= -->
+
+            <div class="instruccion-navegacion">
+
+                <span class="instruccion-pc">
+                    UTILIZA LAS FLECHAS PARA EXPLORAR
+                </span>
+
+                <span class="instruccion-movil">
+                    DESLIZA PARA EXPLORAR
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+         JAVASCRIPT
+    ========================================= -->
+
+    <script src="js/comedor.js"></script>
+
+</body>
+</html>

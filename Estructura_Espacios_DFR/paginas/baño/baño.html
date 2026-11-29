@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+
+  <title>Baño | Espacio DFR</title>
+
+  <link rel="stylesheet" href="baño.css">
+  <script src="baño.js" defer></script>
+</head>
+
+<body>
+
+  <div class="velo-fondo" aria-hidden="true"></div>
+
+  <!-- ENCABEZADO -->
+  <header class="encabezado">
+
+    <button
+      class="menu"
+      id="botonMenu"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      aria-controls="menuMovil"
+      type="button">
+      ☰
+    </button>
+    <!-- LOGO -->
+    <a href="../../index.html#nosotros" class="logo-principal">
+      <div class="logo-icono">
+        <span>
+          <img
+            src="imagenes/Logo_Principal.png" alt="Logo de ESPACIO DFR"
+            >
+        </span>
+      </div>
+    </a>
+
+    <a class="logo" href="index.html">ESPACIO DFR</a>
+
+    <!-- MENÚ DE ESCRITORIO -->
+    <nav class="navegacion">
+
+      <a href="../../index.html">Inicio</a>
+
+      <a href="../../Sobre_la-empresa_Espacio_DFR/nosotros.html">
+        Nosotros
+      </a>
+
+      <!-- MÁS COLECCIONES -->
+      <div class="desplegable-colecciones">
+
+        <button
+          class="boton-colecciones"
+          id="abrirColeccionesNav"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menuColeccionesNav">
+
+          Seguir Explorando:
+
+          <span class="flecha-colecciones">⌄</span>
+
+        </button>
+
+        <div
+          class="menu-colecciones"
+          id="menuColeccionesNav"
+          hidden>
+
+          <a href="../poltronas/poltronas.html">Poltronas</a>
+
+          <a href="../cortinas y persianas/cortinas&persianas.html">
+            Cortinas & Persianas
+          </a>
+
+          <a href="../multimuebles/multimuebles.html">
+            Multimuebles
+          </a>
+
+          <a href="../bifes/bifes.html">Bifes</a>
+
+          <a href="../sala/sala.html">Salas</a>
+
+          <a href="../dormitorio/dormitorio.html">
+            Dormitorios
+          </a>
+
+          <a href="../comedor/comedor.html">Comedores</a>
+
+          <a href="../oficina/oficina.html">Oficina</a>
+
+          <a href="../cocina/cocina.html">Cocina</a>
+
+        </div>
+
+      </div>
+
+    </nav>
+
+    
+    <!-- MENÚ MÓVIL -->
+    <nav
+      class="menu-movil"
+      id="menuMovil"
+      aria-hidden="true">
+
+      <a href="../../index.html">
+        <h3>Inicio</h3>
+      </a>
+
+      <a href="../../Sobre_la-empresa_Espacio_DFR/nosotros.html">
+        <h3>Nosotros</h3>
+      </a>
+
+      <!-- MÁS COLECCIONES - MENÚ MÓVIL -->
+      <div class="desplegable-colecciones">
+
+        <button
+          class="boton-colecciones"
+          id="abrirColeccionesMovil"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menuColeccionesMovil">
+
+          <h4>Seguir Explorando:</h4>
+
+          <span class="flecha-colecciones">⌄</span>
+
+        </button>
+
+        <div
+          class="menu-colecciones"
+          id="menuColeccionesMovil"
+          hidden>
+
+          <a href="../dormitorio/dormitorio.html">
+            Dormitorios
+          </a>
+
+          <a href="../comedor/comedor.html">
+            Comedores
+          </a>
+
+          <a href="../oficina/oficina.html">
+            Oficina
+          </a>
+
+          <a href="../cocina/cocina.html">
+            Cocina
+          </a>
+
+          <a href="../baño/baño.html">Baños</a>
+
+          <a href="../poltronas/poltronas.html">Poltronas</a>
+
+          <a href="../cortinas y persianas/cortinas&persianas.html">
+            Cortinas & Persianas
+          </a>
+
+          <a href="../multimuebles/multimuebles.html">Multimuebles</a>
+
+          <a href="../bifes/bifes.html">Bifes</a>
+
+        </div>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+  <!-- CONTENIDO DEL PRODUCTO -->
+  <main class="producto">
+
+    <!-- GALERÍA -->
+    <section class="galeria">
+
+      <div class="imagen-producto">
+
+        <button
+          class="volver"
+          onclick="history.back()"
+          aria-label="Volver"
+          type="button">
+          ‹
+        </button>
+
+        <img
+          id="imagenSala"
+          src=""
+          alt="Baño privado de Espacio DFR">
+
+      </div>
+
+    </section>
+
+
+    <!-- INFORMACIÓN -->
+    <section class="informacion">
+
+      <h1>Baños para tu Hogar</h1>
+
+      <p class="descripcion">
+        Diseño, estructura y comodidad para transformar tus espacios.
+      </p>
+
+
+      <!-- SELECCIÓN DE COLOR -->
+      <div class="seccion-opciones">
+
+        <h2>Color</h2>
+
+        <p class="seleccion-actual">
+          Color seleccionado:
+          <strong id="nombreColor">Negro</strong>
+        </p>
+
+        <div class="colores" id="selectorColores">
+
+          <button
+            class="color-opcion activo"
+            data-color="Negro"
+            style="--color:#202020"
+            aria-label="Negro"
+            aria-pressed="false"
+            type="button">
+
+            <span class="muestra"></span>
+            <span>Negro</span>
+
+          </button>
+
+          <button
+            class="color-opcion"
+            data-color="Blanco"
+            style="--color:#f4f2ed"
+            aria-label="Blanco"
+            aria-pressed="false"
+            type="button">
+
+            <span class="muestra"></span>
+            <span>Blanco</span>
+
+          </button>
+
+          <button
+            class="color-opcion"
+            data-color="Rojo"
+            style="--color:#bd2029"
+            aria-label="Rojo"
+            aria-pressed="false"
+            type="button">
+
+            <span class="muestra"></span>
+            <span>Rojo</span>
+
+          </button>
+
+          <button
+            class="color-opcion"
+            data-color="Azul"
+            style="--color:#49688f"
+            aria-label="Azul"
+            aria-pressed="false"
+            type="button">
+
+            <span class="muestra"></span>
+            <span>Azul</span>
+
+          </button>
+
+          <button
+            class="color-opcion"
+            data-color="Gris"
+            style="--color:#999794"
+            aria-label="Gris"
+            aria-pressed="false"
+            type="button">
+
+            <span class="muestra"></span>
+            <span>Gris</span>
+
+          </button>
+
+          <button
+            class="color-opcion"
+            data-color="Café"
+            style="--color:#79503b"
+            aria-label="Café"
+            aria-pressed="false"
+            type="button">
+
+            <span class="muestra"></span>
+            <span>Café</span>
+
+          </button>
+
+          <button
+            class="color-opcion"
+            data-color="Beige"
+            style="--color:#ddcbb4"
+            aria-label="Beige"
+            aria-pressed="false"
+            type="button">
+
+            <span class="muestra"></span>
+            <span>Beige</span>
+
+          </button>
+
+          <button
+            class="color-opcion"
+            data-color="Amarillo"
+            style="--color:#e5bd39"
+            aria-label="Amarillo"
+            aria-pressed="false"
+            type="button">
+
+            <span class="muestra"></span>
+            <span>Amarillo</span>
+
+          </button>
+
+          <button
+            class="color-opcion"
+            data-color="Verde"
+            style="--color:#536044"
+            aria-label="Verde"
+            aria-pressed="true"
+            type="button">
+
+            <span class="muestra"></span>
+            <span>Verde</span>
+
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <!-- TIPOS DE BAÑOS 
+      <div class="seccion-opciones" id="tipos-sala">
+
+        <h2>Tipos de Baño</h2>
+
+        <div class="tipos-sala" id="selectorTiposSala">
+
+          <button
+            class="tipo-sala activo"
+            data-tipo="Privado"
+            aria-pressed="true"
+            type="button">
+            Privado
+          </button>
+
+          <button
+            class="tipo-sala"
+            data-tipo="Social"
+            aria-pressed="false"
+            type="button">
+            Social
+          </button>
+
+          <button
+            class="tipo-sala"
+            data-tipo="Compartido"
+            aria-pressed="false"
+            type="button">
+            Compartido
+          </button>
+
+        </div>
+
+      </div>
+    -->
+
+
+
+      <!-- PRECIO Y CARRITO
+      <div class="compra">
+
+        <div class="precio">
+          <span>Precio</span>
+          <strong>$299.000 COP</strong>
+        </div>
+
+        <button
+          class="agregar"
+          id="agregarCarrito"
+          type="button">
+
+          <span>♧</span>
+          Agregar al carrito
+
+        </button>
+
+      </div>
+      -->
+
+      <p class="mensaje" id="mensaje" role="status"></p>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
